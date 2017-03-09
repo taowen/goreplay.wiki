@@ -1,0 +1,22 @@
+goreplay can be used to make test easy.
+
+# Unit Test
+
+Use `goreplay` to capture input and output of one service. capture using raw_socket without interrupting the production server.
+
+Then replay the captured traffic offline. for output traffic
+
+* mocked by matching request/response from captured traffic
+* mocked manually
+
+Replay will need to be done using proxy, as we need to control the output traffic. iptables -j DNAT should solve the problem
+
+Compared to write test in java and using JMock (or similar pattern), this way we can
+
+* mock external service using one framework, no matter is java or python, everything can be mocked in the same way
+* test data is imported from production environment
+* even mocking database is possible
+
+# System Test
+
+Putting units together as system is a non-trivial task. Replay 
