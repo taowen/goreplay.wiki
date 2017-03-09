@@ -19,5 +19,7 @@ Compared to write test in java and using JMock (or similar pattern), this way we
 
 # System Test
 
-The goal is to replay request to a system (with many micro services in it), and make it work.
+The goal is to replay request to a system (with many micro services in it), and make it work. First, we will capture the request/response from entry point
+
+![](images/1.png)
 
