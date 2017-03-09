@@ -45,6 +45,6 @@ inspired by dapper from google
 
 After all 3 things have been done, we can replay a request to a module under test, within the context of big system of services. The enabling technology would be 
 
-* system wide database mock, the request will reference test user, we need to make the test user just like the normal user
+* system wide database mock, the request will reference test user, we need to make the test user just like the normal user. Otherwise, we need to make a actual copy of user to make a test user
 * traffic coloring: mark trace_id. This can be done using thread local or goroutine local 
 * traffic divertion: router node (such as nginx)
