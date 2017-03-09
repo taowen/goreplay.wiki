@@ -1,8 +1,8 @@
-goreplay can be used to make test easy.
+goreplay can be improved to make test even easier
 
 # Unit Test
 
-Use `goreplay` to capture input and output of one service. capture using raw_socket without interrupting the production server.
+Use `goreplay` to capture both input and output (3rd party dependencies) of one service. capture using raw_socket without interrupting the production server.
 
 Then replay the captured traffic offline. for output traffic
 
@@ -19,4 +19,5 @@ Compared to write test in java and using JMock (or similar pattern), this way we
 
 # System Test
 
-Putting units together as system is a non-trivial task. Replay 
+The goal is to replay request to a system (with many micro services in it), and make it work.
+
